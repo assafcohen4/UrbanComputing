@@ -11,4 +11,4 @@ __pycache__/
 .env
 .env.*
 .vscode/
-!data/example_ratings.csv
+data/

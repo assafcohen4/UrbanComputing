@@ -1,4 +1,0 @@
-numpy
-scipy
-packaging
-scikit-fuzzy==0.5.0
