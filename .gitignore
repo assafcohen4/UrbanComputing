@@ -1,0 +1,14 @@
+# Keep survey exports and local results out of Git.
+*.csv
+*.xlsx
+*.zip
+*.bundle
+outputs/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vscode/
+!data/example_ratings.csv
